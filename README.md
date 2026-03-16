@@ -2,7 +2,7 @@
 
 Sviluppa una landing page per Yamaha utilizzando HTML, CSS. La pagina deve essere responsive.
 Puoi utilizzare Tailwind, Bootstrap o Daisyui per lo stile, l'importante è che la pagina sia fedele all'originale ([vedi link](https://www.yamaha-motor.eu/it/it/home/)).
-Troverai alcune immagini nella cartella `public` che puoi utilizzare.
+Troverai alcune immagini nella cartella `assets` che puoi utilizzare.
 Per le icone puoi utilizzare [Fontawesome](https://fontawesome.com/search?o=r) o [Heroicons](https://heroicons.com/) o similari.
 
 Esempio:
@@ -10,23 +10,6 @@ Esempio:
 ```html
 <img src="/logo.svg" alt="Yamaha" />
 ```
-
-## Istruzioni per l'installazione
-
-1. Installa le dipendenze:
-
-   ```bash
-   npm install
-   ```
-
-2. Avvia il server di sviluppo:
-
-   ```bash
-   npm run dev
-   ```
-
-Se scegli di utilizzare tailwind, assicurati di decommentare la linea `@import "tailwindcss` nel file `src/style.css`.
-
 ## Mockup di riferimento
 
 ### Desktop
